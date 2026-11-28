@@ -47,7 +47,7 @@ Simulador de escenarios de política pública. Arquitectura híbrida con motor d
 Simulador de mercado de agentes heterogéneos con un motor dual en Python (Polars) y Rust (PyO3). Integra evolución genética mediante DEAP, calibración con Optuna, dashboard en Streamlit y persistencia optimizada en SQLite/PostgreSQL.  
 `Rust` · `Python` · `DEAP` · `Streamlit` · `PostgreSQL`
 
-### 🛡️ [Anti Leak Client](https://github.com/srwangcr/anti-leak-client)
+### 🛡️ [Anti Leak Client](https://github.com/srwangcr/Anti_Leak_Client/)
 Aplicación de escritorio multiplataforma (Tauri 2 + Rust) para verificación de origen de imágenes y OSINT. Implementa procesamiento local de hashes criptográficos (SHA-256) y perceptuales (pHash), con puente hacia Google Cloud Vision API para Web Detection.  
 `Rust` · `Tauri 2` · `OSINT` · `TypeScript`
 
@@ -55,7 +55,7 @@ Aplicación de escritorio multiplataforma (Tauri 2 + Rust) para verificación de
 Sistema de defensa activa para entornos Linux. Genera honeypots, asigna niveles de riesgo por usuario y activa contención mediante Docker ante patrones de cifrado sospechosos en archivos señuelo.  
 `Python` · `Cybersecurity` · `Docker` · `GPLv3`
 
-### 👻 [Kelpie-Ghost](https://github.com/srwangcr/Kelpie-Ghost)
+### 👻 [Kelpie-Ghost](https://github.com/srwangcr/-KELPIE-GHOST)
 Herramienta de análisis de red y pentesting orientada a la evasión. Orquesta la creación de interfaces de red virtuales efímeras (veth) con identidades L2/L3 aleatorias (MAC/IP) en Linux para paralelización de escaneos y ofuscación de topología.  
 `Python` · `Scapy` · `Linux Networking` · `Security`
 
